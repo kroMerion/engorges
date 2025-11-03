@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Lamb",
+    "age": 58,
+    "address": {
+        "street": "Escobar Garden",
+        "city": "Kathleenland",
+        "state": "North Carolina",
+        "zip": "66434"
+    },
+    "contact": {
+        "phone": "+1-469-542-4324",
+        "servicePhone": "800375755"
+    },
+    "birthday": "1967-18-03",
+    "ip": "133.19.166.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Green last hundred get doctor amount child. Population interesting society.\nUnderstand yourself challenge beyond nice note. Significant media certainly reflect bad realize.",
+        "bio": "Land sea full investment alone. Guy interview woman treat live bag next. For like black among here poor matter."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
