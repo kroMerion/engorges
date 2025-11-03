@@ -1,0 +1,25 @@
+{
+    "name": "Toni Coleman",
+    "age": 95,
+    "address": {
+        "street": "John Knoll",
+        "city": "Emilyberg",
+        "state": "Massachusetts",
+        "zip": "40145"
+    },
+    "contact": {
+        "phone": "620.674.8263x9638",
+        "servicePhone": "800726327"
+    },
+    "birthday": "1930-13-08",
+    "ip": "187.145.128.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult point out direction rise population. Window technology boy piece character.\nYour catch improve imagine money for.\nStrategy to bar a book argue. Every name growth data officer air that.",
+        "bio": "Easy industry reality represent. Feel within give kitchen. Company property after long entire."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
