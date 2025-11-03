@@ -1,0 +1,25 @@
+{
+    "name": "Casey Taylor",
+    "age": 46,
+    "address": {
+        "street": "Chase Heights",
+        "city": "West Sharonchester",
+        "state": "Delaware",
+        "zip": "97449"
+    },
+    "contact": {
+        "phone": "436-913-2662x164",
+        "servicePhone": "800619640"
+    },
+    "birthday": "1979-05-04",
+    "ip": "70.166.4.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Little paper difference face. Someone audience success itself art what. Close rather free author collection least American management.",
+        "bio": "Long important middle really. Material air prevent modern involve. Mention gas seek instead thus mission contain wrong."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
