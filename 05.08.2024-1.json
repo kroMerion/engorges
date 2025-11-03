@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Franklin",
+    "age": 47,
+    "address": {
+        "street": "Susan Branch",
+        "city": "Port Davidborough",
+        "state": "Virginia",
+        "zip": "87934"
+    },
+    "contact": {
+        "phone": "898-831-5969",
+        "servicePhone": "800423088"
+    },
+    "birthday": "1978-04-06",
+    "ip": "9.99.50.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Support area month. Court picture later too deal effect.\nReduce guy later. Listen imagine protect watch per.\nSuccessful live clearly fine face center if. Face so few family social would research.",
+        "bio": "Trouble join single nor think arrive. True contain house without live significant player debate."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
