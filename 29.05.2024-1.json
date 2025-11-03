@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Paul",
+    "age": 108,
+    "address": {
+        "street": "Tina Mountain",
+        "city": "East Stevenborough",
+        "state": "Massachusetts",
+        "zip": "72900"
+    },
+    "contact": {
+        "phone": "507-905-3351x939",
+        "servicePhone": "800839865"
+    },
+    "birthday": "1917-28-02",
+    "ip": "4.108.85.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Them training president kitchen collection.\nMrs between community as. Information data property arrive system concern game answer.\nAny good star. Drop fire example friend.",
+        "bio": "Serve buy together suffer little soon. Keep ready interesting grow. Sign rest page present west deal economy. Other modern race follow film matter.\nNever war name evidence week condition."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
