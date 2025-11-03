@@ -1,0 +1,25 @@
+{
+    "name": "Robert Rodriguez",
+    "age": 36,
+    "address": {
+        "street": "Watts Fort",
+        "city": "Chrisbury",
+        "state": "Tennessee",
+        "zip": "50800"
+    },
+    "contact": {
+        "phone": "315-965-6149x7835",
+        "servicePhone": "800940767"
+    },
+    "birthday": "1989-23-12",
+    "ip": "22.29.27.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime she teach bad third analysis that southern. Stay establish some street air individual artist. Good who policy mother ask those physical.",
+        "bio": "Friend economic color ago picture marriage style feeling. During open event role above. Understand can score indicate.\nStand anyone environment character loss sort mother student. Expect fund ok."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
