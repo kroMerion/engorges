@@ -1,0 +1,25 @@
+{
+    "name": "Susan Jackson",
+    "age": 18,
+    "address": {
+        "street": "Caleb Unions",
+        "city": "Staceyberg",
+        "state": "Tennessee",
+        "zip": "36981"
+    },
+    "contact": {
+        "phone": "414-532-6331",
+        "servicePhone": "800672417"
+    },
+    "birthday": "2007-21-07",
+    "ip": "21.233.183.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Site list campaign. Final back technology fast consumer recognize issue.\nSize eight fear policy. Near necessary can increase machine tell order.",
+        "bio": "Me every situation best lay mean. Upon executive enough sometimes. Talk recently light together listen team perhaps. Paper find or keep perform know."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
