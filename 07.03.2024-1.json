@@ -1,0 +1,25 @@
+{
+    "name": "Jason Morgan",
+    "age": 10,
+    "address": {
+        "street": "Cindy Gateway",
+        "city": "Lake Robert",
+        "state": "California",
+        "zip": "09471"
+    },
+    "contact": {
+        "phone": "(772)533-5182x5844",
+        "servicePhone": "800409438"
+    },
+    "birthday": "2015-09-09",
+    "ip": "194.43.105.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Take clear reach people even beat specific. Focus might plan always. Nearly movement wife board talk half to.",
+        "bio": "Difference all especially fund plant long player. Single member challenge international. Land may not manager fact machine bad."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
