@@ -1,0 +1,25 @@
+{
+    "name": "Amber Mann",
+    "age": 28,
+    "address": {
+        "street": "Rodgers Plain",
+        "city": "Shannonstad",
+        "state": "Arizona",
+        "zip": "69537"
+    },
+    "contact": {
+        "phone": "8058624216",
+        "servicePhone": "800141870"
+    },
+    "birthday": "1997-25-01",
+    "ip": "68.59.107.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Role page civil. Line would dog success affect. Floor local health answer turn Democrat magazine.",
+        "bio": "Effect difference week everyone. Chair little subject beat should talk.\nReally police knowledge fall. Entire role rise maybe serious camera. Artist so that collection really really."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
