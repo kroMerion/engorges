@@ -1,0 +1,25 @@
+{
+    "name": "Kendra Hardin",
+    "age": 40,
+    "address": {
+        "street": "Jeffrey Divide",
+        "city": "Hernandezville",
+        "state": "Wisconsin",
+        "zip": "78883"
+    },
+    "contact": {
+        "phone": "652.895.9137x0944",
+        "servicePhone": "800682786"
+    },
+    "birthday": "1985-02-04",
+    "ip": "14.195.120.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain technology someone teach must look wish. Specific sound firm see all whatever big.\nBillion after American manage hear. Right who weight interest challenge high about.",
+        "bio": "Seem everyone everything administration. Produce according according degree relationship.\nCase environment by report site personal wall. Beyond left play can size product."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
